@@ -1,6 +1,6 @@
 # nothoovs-toolbox
 
-A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.1.9** improves text contrast in progress and confirmation dialogs, including the Close button, status labels and Xbox component choices.
+A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.2.0** adds a graphite, copper, blue, and cyan theme, keeps tool tabs visible in smaller windows, and adds Home, Windows Settings and Startup Manager pages.
 
 [Download the latest release](https://github.com/nothoov/toolbox/releases/latest) · [Changelog](CHANGELOG.md) · [Discord support](https://www.discord.gg/89YeTh3zgB)
 
@@ -8,7 +8,10 @@ A Windows desktop toolbox for system information, maintenance, repair and config
 
 | Page | Features |
 | --- | --- |
-| **Overview** | CPU, GPU, memory, motherboard, BIOS and Windows details; shortcuts to personal settings, services, registry controls and VALORANT compatibility checks. Personal Settings includes Apply and Restore controls for the optional nothoov Matte Chalk cursor pack. |
+| **Home** | CPU, GPU, memory, motherboard and Windows details with shortcuts to the most-used tools. |
+| **Optimization Suite** | Personal settings, services, registry controls and VALORANT compatibility checks. Personal Settings includes Apply and Restore controls for the optional nothoovs-toolbox Matte Chalk cursor pack. |
+| **Windows Settings** | Read and change pointer precision, file name extensions, hidden files and desktop icon visibility. |
+| **Startup Manager** | Search installed startup entries and scheduled tasks, then open the Windows tools to make changes. |
 | **Windows Repair** | DISM and SFC, separately or together, with live progress and saved session logs. |
 | **GPU Studio** | Automatic discovery of compatible NVIDIA WHQL Game Ready drivers, driver debloating, clean-install workflow and profile settings that use the installed driver's current game profiles. |
 | **COD Config** | Install and restore supported Call of Duty configurations, with backups of original settings. |
@@ -23,7 +26,7 @@ A Windows desktop toolbox for system information, maintenance, repair and config
 2. Save it in a folder you can keep and open it on Windows. Approve the administrator prompt for system tools.
 3. Choose a page and review the action before applying changes. Keep the app open while an operation is running.
 
-To use the included cursor pack, open **Overview → Personal Settings → nothoov Matte Chalk cursors** and choose **Install & apply**. **Restore previous** returns to your saved cursor scheme.
+To use the included cursor pack, open **Optimization Suite → Personal Settings → nothoovs-toolbox Matte Chalk cursors** and choose **Install & apply**. **Restore previous** returns to your saved cursor scheme.
 
 GPU Studio checks NVIDIA for Game Ready releases matched to your detected GPU and Windows version, so newly released compatible drivers can appear without a toolbox update. New entries use the same driver debloat and clean-install steps as the existing choices. You still choose the driver and confirm the operation; discovery does not install anything. If the live lookup is unavailable, the toolbox can use recent saved NVIDIA entries alongside NVCleanstall's compatible driver list. A download still requires internet access unless the package is already cached.
 
@@ -36,6 +39,8 @@ The standalone executable is the file to share. GPU Studio's NVIDIA controls req
 ## Updates
 
 The app checks this repository's releases at startup. When a newer version is available, it asks whether to download and install it now. Choose **Yes** to update, or **No** to keep using the current version and update later with **Check for updates**. Downloads and installation start only after your confirmation. Downloads are verified before installation, and the previous executable is retained for recovery. You can also download releases manually from GitHub.
+
+If you update from nothoovs-toolbox v0.1.9, the app reopens in the new theme. Your existing executable keeps its filename on disk during the update.
 
 ## Support
 

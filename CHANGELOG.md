@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 — 2026-12-11
+
+- Updated the toolbox with the original nH logo and a graphite, copper, blue, and cyan theme. Tool tabs wrap in smaller windows.
+- Added Home with hardware details and shortcuts.
+- Added Windows Settings for pointer precision, file name extensions, hidden files, and desktop icon visibility. Settings refresh when the toolbox regains focus.
+- Added Startup Manager to review startup apps and scheduled tasks and open the Windows tools that manage them.
+- Added read-only registry and PowerShell previews for individual tweaks and a source preview for the DISM + SFC full repair.
+
 ## 0.1.9 — 2026-11-26
 
 - Improved text contrast in progress and confirmation dialogs, including the Close button, status labels and Xbox component choices.
