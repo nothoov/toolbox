@@ -1,6 +1,6 @@
 # nothoovs-toolbox
 
-A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.2.1** expands Windows Settings, adds Individual Tweaks and MW4 Network Test, and updates Home and Startup Manager.
+A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.3.1** adds a grouped sidebar, automatic restore points and up to 30 days of hardware history. Press **Ctrl+K** to find a tool or setting.
 
 [Download the latest release](https://github.com/nothoov/toolbox/releases/latest) · [Changelog](CHANGELOG.md) · [Discord support](https://www.discord.gg/89YeTh3zgB)
 
@@ -8,17 +8,18 @@ A Windows desktop toolbox for system information, maintenance, repair and config
 
 | Page | Features |
 | --- | --- |
-| **Home** | Hardware, Windows, security, drive usage, active power plan, and uptime. |
+| **Home** | Pinned tools, recent changes, hardware trends, CPU comparisons, security status, drive usage, power plan and uptime. |
+| **Change history** | Review recent changes, recover supported settings and manage Windows restore points. |
 | **Optimization Suite** | Personal settings, services, registry controls and VALORANT compatibility checks. Individual Tweaks shows 33 entries with a source preview, Apply, Reset and Undo. |
-| **Windows Settings** | 47 controls, including the master desktop icons switch and five individual icons. Availability depends on Windows, policy and hardware. |
-| **Startup Manager** | Search startup apps and scheduled tasks, see their current state and manage eligible items inline. |
+| **Windows Settings** | Review changes together, save profiles and choose from 47 controls, including the master desktop icons switch and five individual icons. Availability depends on Windows, policy and hardware. |
+| **Startup Manager** | Search startup apps and scheduled tasks, see available publisher and slow-launch details and manage eligible items inline. |
 | **MW4 Network Test** | Record server latency and packet loss, review graphs, and compare runs. |
-| **Windows Repair** | DISM and SFC, separately or together, with live progress and saved session logs. |
-| **GPU Studio** | Automatic discovery of compatible NVIDIA WHQL Game Ready drivers, driver debloating, clean-install workflow and profile settings that use the installed driver's current game profiles. |
-| **COD Config** | Install and restore supported Call of Duty configurations, with backups of original settings. |
+| **Windows Repair** | DISM and SFC, separately or together, with live progress, time estimates when available and saved session logs. |
+| **GPU Studio** | Automatic discovery of compatible NVIDIA WHQL Game Ready drivers, driver version comparison, driver debloating, clean-install workflow and profile settings that use the installed driver's current game profiles. |
+| **COD Config** | Install and restore supported Call of Duty configurations, with tuning suggestions, backup status and local file comparison. |
 | **Debloat** | Review installed apps and choose which supported apps to remove. |
 | **ISLC Setup** | Configure Intelligent Standby List Cleaner for detected memory, manage startup and control its running state. |
-| **PC Health** | Hardware monitoring and on-demand Windows health and reliability reports. |
+| **PC Health** | Hardware graphs, CSV export and on-demand Windows health and reliability reports. |
 | **Cleanup** | Scan supported cleanup locations, review estimated space and select what to clean. |
 
 ## Getting started
@@ -26,6 +27,10 @@ A Windows desktop toolbox for system information, maintenance, repair and config
 1. Download **`nothoovs-toolbox.exe`** from the [latest release](https://github.com/nothoov/toolbox/releases/latest).
 2. Save it in a folder you can keep and open it on Windows. Approve the administrator prompt for system tools.
 3. Choose a page and review the action before applying changes. Keep the app open while an operation is running.
+
+**Change history → Restore points** controls automatic restore points. This starts enabled. Before supported system changes, Toolbox asks Windows to create a point. If a new point cannot be verified, you can cancel, retry or continue once without one. Keep separate backups of personal files.
+
+**Home → Hardware trends** shows CPU, GPU, memory and system drive readings. Toolbox samples every 30 seconds while open and idle. Temperatures require active sensors. Up to 30 days of readings stay on this PC. Use the graph controls to pause, export or clear them.
 
 To use the included cursor pack, open **Optimization Suite → Personal Settings → nothoovs-toolbox Matte Chalk cursors** and choose **Install & apply**. **Restore previous** returns to your saved cursor scheme.
 
@@ -39,9 +44,9 @@ The standalone executable is the file to share. GPU Studio's NVIDIA controls req
 
 ## Updates
 
-The app checks this repository's releases at startup. When a newer version is available, it asks whether to download and install it now. Choose **Yes** to update, or **No** to keep using the current version and update later with **Check for updates**. Downloads and installation start only after your confirmation. Downloads are verified before installation, and the previous executable is retained for recovery. You can also download releases manually from GitHub.
+Version 0.3.1 checks for new releases in the background. Select **Check for updates** to review an available update and confirm installation. The updater verifies the download and keeps the previous executable for recovery.
 
-Existing v0.1.9 and v0.2.0 installations can check for v0.2.1 from the toolbox. Your executable keeps its filename during the update.
+On v0.1.9, v0.2.0 or v0.2.1, select **Check for updates** and choose **Yes** when v0.3.1 is offered. Your executable keeps its filename during the update.
 
 ## Support
 

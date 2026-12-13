@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.1 — 2026-12-12
+
+- **Grouped sidebar and Home.** Pin and reorder your favorite tools, see recent changes and compare short CPU runs. Use **Ctrl+K** to find tools, settings and tweaks. In a smaller window, open the sidebar with the button at the top left.
+- **Automatic restore points.** Toolbox requests a Windows restore point before supported system changes. If Windows cannot verify a new point, you can cancel, retry or continue once without one. This starts enabled. Open **Change history → Restore points** to manage it or create a point manually. Keep separate backups of personal files.
+- **Hardware trends.** Open **Home** or **PC Health** to review up to 30 days of CPU, GPU, memory and system drive readings. Temperatures appear when sensors are active. Sampling runs while Toolbox is open and idle. You can pause, export a CSV or clear the local history.
+- **Windows Settings and Change history.** Review changes together, save or import profiles and restore supported settings. History checks the current value before offering recovery.
+- **Startup Manager and Windows Repair.** See publisher details and recent slow launches when Windows supplies them. Repair time estimates use observed progress and successful runs on your PC.
+- **Gaming and maintenance.** Review COD tuning suggestions and compare local config files, compare driver versions in GPU Studio, see ISLC thresholds relative to installed memory and review cleanup sizes by category. MW4 Network Test adds estimated jitter and gaps between readings.
+- **Preferences and updates.** Toolbox remembers window placement, adds compact spacing and startup animation controls, and checks for updates in the background. Spanish, Portuguese, French, German and Arabic translations have expanded.
+
 ## 0.2.1 — 2026-12-12
 
 - **Windows Settings** now has 47 controls, including a master desktop icon switch, five individual icon controls, and shortcut arrows. Rows show live or saved state and explain when an option depends on your Windows build, hardware, or policy.
