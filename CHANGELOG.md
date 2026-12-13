@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 2026-12-12
+
+- **Windows Settings** now has 47 controls, including a master desktop icon switch, five individual icon controls, and shortcut arrows. Rows show live or saved state and explain when an option depends on your Windows build, hardware, or policy.
+- **Individual Tweaks** adds 33 entries with registry and action previews, Apply, Reset to Windows defaults, and Undo.
+- **Startup Manager** shows app and task status and can enable or disable eligible entries. **Home** adds Windows security status, the active power plan, uptime, drive usage, and a Task Manager shortcut.
+- **MW4 Network Test** records server latency and packet loss on-device. It supports manual readings, charts, and comparisons between saved runs.
+- **Windows Repair** shows the DISM and SFC commands in the order they run. **Cleanup** shows why temporary files were kept when Windows supplies details.
+
 ## 0.2.0 — 2026-12-11
 
 - Updated the toolbox with the original nH logo and a graphite, copper, blue, and cyan theme. Tool tabs wrap in smaller windows.

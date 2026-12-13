@@ -1,6 +1,6 @@
 # nothoovs-toolbox
 
-A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.2.0** adds a graphite, copper, blue, and cyan theme, keeps tool tabs visible in smaller windows, and adds Home, Windows Settings and Startup Manager pages.
+A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.2.1** expands Windows Settings, adds Individual Tweaks and MW4 Network Test, and updates Home and Startup Manager.
 
 [Download the latest release](https://github.com/nothoov/toolbox/releases/latest) · [Changelog](CHANGELOG.md) · [Discord support](https://www.discord.gg/89YeTh3zgB)
 
@@ -8,10 +8,11 @@ A Windows desktop toolbox for system information, maintenance, repair and config
 
 | Page | Features |
 | --- | --- |
-| **Home** | CPU, GPU, memory, motherboard and Windows details with shortcuts to the most-used tools. |
-| **Optimization Suite** | Personal settings, services, registry controls and VALORANT compatibility checks. Personal Settings includes Apply and Restore controls for the optional nothoovs-toolbox Matte Chalk cursor pack. |
-| **Windows Settings** | Read and change pointer precision, file name extensions, hidden files and desktop icon visibility. |
-| **Startup Manager** | Search installed startup entries and scheduled tasks, then open the Windows tools to make changes. |
+| **Home** | Hardware, Windows, security, drive usage, active power plan, and uptime. |
+| **Optimization Suite** | Personal settings, services, registry controls and VALORANT compatibility checks. Individual Tweaks shows 33 entries with a source preview, Apply, Reset and Undo. |
+| **Windows Settings** | 47 controls, including the master desktop icons switch and five individual icons. Availability depends on Windows, policy and hardware. |
+| **Startup Manager** | Search startup apps and scheduled tasks, see their current state and manage eligible items inline. |
+| **MW4 Network Test** | Record server latency and packet loss, review graphs, and compare runs. |
 | **Windows Repair** | DISM and SFC, separately or together, with live progress and saved session logs. |
 | **GPU Studio** | Automatic discovery of compatible NVIDIA WHQL Game Ready drivers, driver debloating, clean-install workflow and profile settings that use the installed driver's current game profiles. |
 | **COD Config** | Install and restore supported Call of Duty configurations, with backups of original settings. |
@@ -40,7 +41,7 @@ The standalone executable is the file to share. GPU Studio's NVIDIA controls req
 
 The app checks this repository's releases at startup. When a newer version is available, it asks whether to download and install it now. Choose **Yes** to update, or **No** to keep using the current version and update later with **Check for updates**. Downloads and installation start only after your confirmation. Downloads are verified before installation, and the previous executable is retained for recovery. You can also download releases manually from GitHub.
 
-If you update from nothoovs-toolbox v0.1.9, the app reopens in the new theme. Your existing executable keeps its filename on disk during the update.
+Existing v0.1.9 and v0.2.0 installations can check for v0.2.1 from the toolbox. Your executable keeps its filename during the update.
 
 ## Support
 
