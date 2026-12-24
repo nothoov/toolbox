@@ -1,56 +1,121 @@
-# nothoovs-toolbox
+<h1 align="center">nothoovs-toolbox</h1>
 
-A Windows desktop toolbox for system information, maintenance, repair and configuration. Version **0.3.2** adds Gaming Network Diagnostics, App Updater and a reviewed Personal Settings plan. Press **Ctrl+K** to find a tool or setting.
+<p align="center">Monitor your PC, tune Windows and track latency and packet loss in Call of Duty.</p>
 
-[Download the latest release](https://github.com/nothoov/toolbox/releases/latest) · [Changelog](CHANGELOG.md) · [Discord support](https://www.discord.gg/89YeTh3zgB)
+<p align="center">
+  <a href="https://github.com/nothoov/toolbox/releases/latest/download/nothoovs-toolbox.exe"><img src="docs/images/download.png" width="263" alt="Download nothoovs-toolbox.exe for Windows"></a>
+</p>
 
-## What's inside
+<p align="center">
+  <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
+  <a href="https://www.discord.gg/89YeTh3zgB">Discord</a>
+</p>
 
-| Page | Features |
-| --- | --- |
-| **Home** | Pinned tools, recent changes, hardware trends, CPU comparisons, security status, drive usage, power plan and uptime. |
-| **Change history** | Review recent changes, recover supported settings and manage Windows restore points. |
-| **Optimization Suite** | Personal settings, services, registry controls and VALORANT compatibility checks. Individual Tweaks groups 35 entries by category with source previews, Apply, Reset, Undo and Restore saved original. |
-| **Windows Settings** | Review changes together, save profiles and choose from 47 controls, including the master desktop icons switch and five individual icons. Availability depends on Windows, policy and hardware. |
-| **Startup Manager** | Search startup apps and scheduled tasks, see available publisher and slow-launch details and manage eligible items inline. |
-| **MW4 Network Test** | Record timed sessions, import screenshots, compare matching routes and measure delay under download and upload load. The optional bufferbloat test can transfer several GB. |
-| **Windows Repair** | Run diagnostic checks, then review DISM and SFC repairs separately or together. Recovery shortcuts and progress appear alongside the checks. |
-| **GPU Studio** | Automatic discovery of compatible NVIDIA WHQL Game Ready drivers, driver version comparison, driver debloating, clean-install workflow and profile settings that use the installed driver's current game profiles. |
-| **COD Config** | Install and restore supported Call of Duty configurations, with tuning suggestions, backup status and local file comparison. |
-| **Debloat** | Review exact app names before removing selected packages. Windows AI settings have a separate review. |
-| **ISLC Setup** | Configure Intelligent Standby List Cleaner for detected memory, manage startup and control its running state. |
-| **PC Health** | Hardware graphs, CSV export and on-demand Windows health and reliability reports. |
-| **App Updater** | Scan eligible WinGet upgrades, exclude apps and review the selected versions before installation. |
-| **Cleanup** | Scan supported cleanup locations, review estimated space and select what to clean. |
+[![Home dashboard with pinned tools, recent activity, hardware usage and Windows status](docs/images/home.png)](docs/images/home.png)
 
-## Getting started
+## Get started
 
-1. Download **`nothoovs-toolbox.exe`** from the [latest release](https://github.com/nothoov/toolbox/releases/latest).
-2. Save it in a folder you can keep and open it on Windows. Approve the administrator prompt for system tools.
-3. Choose a page and review the action before applying changes. Keep the app open while an operation is running.
+1. Download **`nothoovs-toolbox.exe`** from the [latest release](https://github.com/nothoov/toolbox/releases/latest). You only need the EXE.
+2. Open it on Windows and approve the administrator prompt. No license key is required.
+3. Press <kbd>Ctrl</kbd> + <kbd>K</kbd> and search for **file name extensions**. Select the result to see the current setting before changing it.
 
-**Change history → Restore points** controls automatic restore points. This starts enabled. Before supported system changes, Toolbox asks Windows to create a point. If a new point cannot be verified, you can cancel, retry or continue once without one. Personal Settings always requires a newly verified point. Individual Tweaks has its own backups and skips automatic restore points. Keep separate backups of personal files.
+**Already using Toolbox?** It checks for updates when you open it. Select **Check for updates** and confirm to install. Toolbox verifies the download, restarts and keeps the previous EXE for recovery.
 
-**Home → Hardware trends** shows CPU, GPU, memory and system drive readings. Toolbox samples every 30 seconds while open and idle. Temperatures require active sensors. Up to 30 days of readings stay on this PC. Use the graph controls to pause, export or clear them.
+## Screenshots
 
-To use the included cursor pack, open **Optimization Suite → Personal Settings → nothoovs-toolbox Matte Chalk cursors** and choose **Install & apply**. **Restore previous** returns to your saved cursor scheme.
+Select any image to view it at full size. The v0.3.2 screenshots use sample data.
 
-GPU Studio checks NVIDIA for Game Ready releases matched to your detected GPU and Windows version, so newly released compatible drivers can appear without a toolbox update. New entries use the same driver debloat and clean-install steps as the existing choices. You still choose the driver and confirm the operation. Discovery does not install anything. If the live lookup is unavailable, the toolbox can use recent saved NVIDIA entries alongside NVCleanstall's compatible driver list. A download still requires internet access unless the package is already cached.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/mw4-network-test.png"><img src="docs/images/mw4-network-test.png" alt="MW4 match results with a server latency spike and three bursts of packet loss"></a>
+      <br><strong>MW4 Network Test</strong><br>
+      See when latency spikes and packet loss overlap during a match.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/gaming-network-diagnostics.png"><img src="docs/images/gaming-network-diagnostics.png" alt="Gaming Network Diagnostics measuring 24 ms at idle, 44 ms while downloading and 31 ms while uploading"></a>
+      <br><strong>Gaming Network Diagnostics</strong><br>
+      Measure how much delay downloads and uploads add.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/windows-settings.png"><img src="docs/images/windows-settings.png" alt="Two File Explorer settings queued for review alongside their current values"></a>
+      <br><strong>Windows Settings</strong><br>
+      Search 47 controls, review pending changes together and save a profile.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/individual-tweaks.png"><img src="docs/images/individual-tweaks.png" alt="Background game recording tweak showing current, proposed and default registry values"></a>
+      <br><strong>Individual Tweaks</strong><br>
+      Preview the commands and registry values for 35 tweaks.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/hardware-trends.png"><img src="docs/images/hardware-trends.png" alt="Hardware trends chart with CPU usage, average and peak over 24 hours"></a>
+      <br><strong>Hardware trends</strong><br>
+      Chart up to 30 days of CPU, GPU, memory and drive usage.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/gpu-studio.png"><img src="docs/images/gpu-studio.png" alt="GPU Studio showing the installed NVIDIA driver, a saved rollback version and profile actions"></a>
+      <br><strong>GPU Studio</strong><br>
+      Compare NVIDIA drivers, apply profiles or roll back to a saved driver.
+    </td>
+  </tr>
+</table>
 
-The NVIDIA profile step uses game profiles supplied by your installed driver and applies the toolbox's supported custom settings. Explicit custom profiles, settings and added game associations are retained. Toolbox values take precedence when both specify the same setting. Refreshing driver defaults can restore vendor profiles or associations you previously deleted. Unsupported or unmatched entries are reported. A snapshot is saved before changes, and the resulting profile export reflects the actual installed driver version. New game profiles come from NVIDIA's driver. The toolbox keeps its existing tuning values.
+## Before you make changes
 
-If Auto GPU already installed your driver but stopped at the profile step with a `Microsoft.PowerShell.Utility` error, update the toolbox and use **Apply NVIDIA Profile** in GPU Studio. You do not need to reinstall the driver to retry that step.
+Toolbox requests a restore point by default before supported changes. Open **Change history → Restore points** to manage this or create one yourself. Back up important files separately before removing apps or running Cleanup.
 
-The standalone executable is the file to share. GPU Studio's NVIDIA controls require compatible NVIDIA hardware. Other features depend on the software and hardware installed on the PC. Internet access is needed for update checks and tools that download components.
+- **Optimization Suite → Personal Settings** asks about Windows Search, VALORANT and Xbox or Game Pass. Toolbox verifies a new restore point before applying the plan. Debloat and Cleanup are separate choices.
+- **Individual Tweaks** saves registry values and skips automatic restore points. **Undo** reverses the last change. **Restore saved original** returns to the first saved value when available.
 
-## Updates
+## Common questions
 
-Toolbox checks for new releases in the background. Select **Check for updates** to review an available update and confirm installation. The updater verifies the download and keeps the previous executable for recovery.
+<details>
+<summary><strong>How do I customize Home?</strong></summary>
 
-On older builds, select **Check for updates** and confirm **v0.3.2** when offered. Your executable keeps its filename during the update.
+Select **Manage pins** on Home to choose and reorder tools. In a small window, use the button at the top left to open the sidebar. **Toolbox preferences** includes compact spacing, reduced motion and an option to skip the startup animation.
+
+</details>
+
+<details>
+<summary><strong>Which network test should I run?</strong></summary>
+
+For in-game readings, enable **Server Latency** and **Packet Loss** in Call of Duty under **Settings → Interface → Telemetry**. Join a match, choose **MW4 Network Test → Start test**, then switch back to the game.
+
+If lag shows up when someone downloads or uploads, open **MW4 Network Test → Gaming Network Diagnostics**. Pause games and streams before selecting **Bufferbloat test**. It starts immediately and **can use several GB of data**. In the screenshot above, the connection took 24 ms to respond at idle and 44 ms while downloading. That is 20 ms of added delay.
+
+</details>
+
+<details>
+<summary><strong>Which tools can help with Windows maintenance?</strong></summary>
+
+- **Startup Manager** lists startup apps and scheduled tasks. Windows may also provide publisher details and slow launch times.
+- **Windows Repair** lets you run diagnostic checks before deciding whether to use DISM or SFC.
+- **App Updater** scans for eligible WinGet updates. Choose which apps to update and review the versions before installing.
+
+</details>
+
+<details>
+<summary><strong>Where are my hardware readings stored?</strong></summary>
+
+**Home → Hardware trends** records readings locally every 30 seconds while Toolbox is open and idle. Gaps indicate missing readings. You can pause recording, export the history or clear it. Temperature readings require active PC Health sensors.
+
+</details>
+
+<details>
+<summary><strong>Do I need to reinstall my NVIDIA driver to apply a profile?</strong></summary>
+
+On a supported NVIDIA GPU, open **GPU Studio → Apply NVIDIA Profile Inspector Profile** to use your installed driver. If a driver install finished but the profile step failed, you can retry the profile on its own.
+
+</details>
 
 ## Support
 
-Join [Discord](https://www.discord.gg/89YeTh3zgB) for help or feedback. When reporting a problem, include the app version, Windows version, affected page and exact error message. Include a relevant log if available, after removing personal information.
+[Get help on Discord](https://www.discord.gg/89YeTh3zgB). Include your Toolbox and Windows versions, the page you were using and the exact error message. Remove personal details from screenshots and logs before sharing them.
 
-This repository hosts product information and executable releases. Development source is maintained privately.
+This repository hosts downloads and documentation. The application source is private.
+
