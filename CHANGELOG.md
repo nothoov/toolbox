@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.2 — 2026-12-24
+
+- **Gaming Network Diagnostics.** Open **MW4 Network Test → Gaming Network Diagnostics** to check your connection, router discovery and local port status. The optional bufferbloat test compares delay at idle, during a download and during an upload. Pause games and streams first. **The test can transfer several GB.** It now explains when there is too little data for a reliable result.
+- **MW4 match tools.** Choose your launcher, import a screenshot or record a one- or five-minute session. Compare runs on the same route and review latency, loss, FPS and input delay when available. Frame timing is optional. Review supported network adapter changes separately and restore saved settings.
+- **App Updater.** Scan for eligible WinGet updates, exclude apps and review the versions before you install. Installers run one at a time. Toolbox checks the result before moving on.
+- **Personal Settings and Debloat.** Answer three questions about Windows Search, VALORANT and Xbox or Game Pass. Review the plan and verify a new restore point before applying it. Xbox exclusions carry through to optional cleanup and app removal. Review exact app names and Windows AI settings separately.
+- **35 Individual Tweaks.** Search by name or category, inspect commands and try the new Quantum scheduler option. Undo and Restore saved original keep separate backups. Individual Tweaks does not create a restore point automatically.
+- **Windows Repair and PC Health.** Run diagnostics before deciding on advanced repairs. Toolbox checks for signs of a modified Windows installation and prevents overlapping repairs. Retry a failed health report without leaving the page.
+- **GPU Studio and Windows Settings.** Apply the updated NVIDIA profile independently of a driver install. Explorer readings and Widgets availability now reflect more of your current setup. Recovery prompts and five additional languages have also been updated.
+
 ## 0.3.1 — 2026-12-12
 
 - **Grouped sidebar and Home.** Pin and reorder your favorite tools, see recent changes and compare short CPU runs. Use **Ctrl+K** to find tools, settings and tweaks. In a smaller window, open the sidebar with the button at the top left.
